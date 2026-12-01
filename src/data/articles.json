@@ -1,5 +1,279 @@
 [
  {
+  "slug": "one-million-satellites-could-change-our-night-sky",
+  "title": "One Million Satellites Could Change Our Night Sky",
+  "summary": "The US has approved a plan to put SpaceX computers in orbit.",
+  "date": 1796112000000,
+  "cover": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/covers/1796100880311-cover.png",
+  "originalUrl": "https://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/bltf4cdf2af47159e12/6b071c5f5506bb38bca5b0ec/FCC_report_and_order_on_SpaceX_Starmind_AI_constellation_11-25-2026.pdf",
+  "reads": 1127,
+  "levels": {
+   "1": {
+    "content": "On November 25, a US agency gave SpaceX permission to put up to one million satellites in space. The project is called Starmind. The satellites would carry computers to do work for artificial intelligence, or AI. One million is the most SpaceX can put up under this plan.\n\nThe satellites can use sunlight for power. But computers get hot. It can be hard to keep them cool in space.\n\nSatellites can also reflect light from the sun. We may see them as moving lights in the night sky. The lights can leave lines in photos that scientists take of stars. How much the sky changes will depend on how many satellites go up.",
+    "vocabulary": [
+     {
+      "word": "permission",
+      "definition": "When someone in charge says you can do something."
+     },
+     {
+      "word": "power",
+      "definition": "Energy that makes a machine work."
+     },
+     {
+      "word": "reflect",
+      "definition": "Send light back when it hits something."
+     }
+    ],
+    "quiz": [
+     {
+      "question": "What would the Starmind satellites carry?",
+      "options": [
+       "Computers.",
+       "Telescopes.",
+       "Weather tools."
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/audios/one-million-satellites-could-change-our-night-sky/level-1/e45b85d8e0a044142ffb69799c8ccc7e2b06942fb0c8d23665cedba1fecd6ae3.mp3"
+   },
+   "2": {
+    "content": "On November 25, the US Federal Communications Commission (FCC) gave SpaceX conditional approval for Starmind, a network of up to one million satellites. The satellites would work as data centers, using computers to process information for artificial intelligence. One million is the limit under the approval. The FCC requires the first satellite to be operating by November 2033.\n\nOn Earth, data centers need electricity and cooling. Some paths around Earth allow satellites to collect sunlight for long periods. But space has almost no air to carry heat away, so engineers must find other ways to keep equipment cool.\n\nA bigger satellite network could also make space more crowded. Collisions can create fast-moving debris that threatens other spacecraft. Satellites can reflect sunlight and leave bright lines across pictures taken by telescopes.\n\nIt remains unclear how much of the network SpaceX will build. The effect on the night sky will depend in part on how many satellites go into orbit.",
+    "vocabulary": [
+     {
+      "word": "conditional",
+      "definition": "Allowed only if certain requirements are met."
+     },
+     {
+      "word": "process",
+      "definition": "Use a computer to work with information."
+     },
+     {
+      "word": "debris",
+      "definition": "Broken pieces left behind after something is damaged."
+     },
+     {
+      "word": "orbit",
+      "definition": "The path an object follows around a planet or another object in space."
+     }
+    ],
+    "quiz": [
+     {
+      "question": "Why is cooling computers in space difficult?",
+      "options": [
+       "Satellites cannot collect sunlight in space.",
+       "Telescopes produce too much heat nearby.",
+       "There is almost no air to carry heat away."
+      ],
+      "answer": 2
+     },
+     {
+      "question": "How could the satellites affect pictures taken by telescopes?",
+      "options": [
+       "They could cause stars to give off less light.",
+       "They could make telescope cameras use more electricity.",
+       "They could leave bright lines when they reflect sunlight."
+      ],
+      "answer": 2
+     }
+    ],
+    "audio": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/audios/one-million-satellites-could-change-our-night-sky/level-2/3bcfe7c3135ecd094d297d3dc1fb87e58887faac29e845add4249591443a136c.mp3"
+   },
+   "3": {
+    "content": "On November 25, the US Federal Communications Commission conditionally authorized SpaceX's Starmind network of up to one million satellites. The spacecraft would act as data centers for tasks such as AI computing. The license requires SpaceX to have its first satellite in operation by November 2033. One million is the authorized ceiling, and whether the company will reach it remains uncertain.\n\nSome orbits offer long periods of sunlight for solar power. Cooling is harder: with almost no air to carry away waste heat, the spacecraft must radiate it into space. The cost of manufacturing and launching the equipment is another obstacle, and the economics of operating orbital data centers on this scale remain unproven.\n\nA large fleet would also bring environmental trade-offs. Collisions can create debris that threatens other spacecraft. When satellites reenter the atmosphere, they can release particles and gases, although the combined effects of many reentries are still poorly understood. Reflected sunlight can leave streaks in telescope images and interfere with observations.\n\nThe FCC requires SpaceX to file a final debris plan before deploying Starmind satellites above 600 kilometers. The eventual impact on the night sky will depend partly on the number and brightness of the satellites that actually fly.",
+    "vocabulary": [
+     {
+      "word": "ceiling",
+      "definition": "The highest number or amount allowed."
+     },
+     {
+      "word": "radiate",
+      "definition": "Send energy, such as heat, outward."
+     },
+     {
+      "word": "unproven",
+      "definition": "Not yet shown to work or be true."
+     },
+     {
+      "word": "reenter",
+      "definition": "Enter a place or area again after leaving it."
+     },
+     {
+      "word": "streaks",
+      "definition": "Long, narrow marks or lines."
+     }
+    ],
+    "quiz": [
+     {
+      "question": "What does the one-million figure represent?",
+      "options": [
+       "The number required to be operating by 2033.",
+       "The largest number the authorization allows.",
+       "The number SpaceX has already launched."
+      ],
+      "answer": 1
+     },
+     {
+      "question": "What remains uncertain about satellites reentering the atmosphere?",
+      "options": [
+       "The combined effects of many reentries are poorly understood.",
+       "Reentries have effects only when satellites collide in orbit.",
+       "Scientists know they release only harmless gases."
+      ],
+      "answer": 0
+     },
+     {
+      "question": "What does the FCC require before SpaceX deploys Starmind satellites above 600 kilometers?",
+      "options": [
+       "SpaceX must show that one million satellites are already in operation.",
+       "SpaceX must prove the satellites can cool themselves without radiating heat.",
+       "SpaceX must file a final plan for dealing with orbital debris."
+      ],
+      "answer": 2
+     }
+    ],
+    "audio": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/audios/one-million-satellites-could-change-our-night-sky/level-3/d0a77852cb1c003b03e92318942e098f415fd11d53bdebd876eb8bbf615d42f0.mp3"
+   }
+  }
+ },
+ {
+  "slug": "a-french-alpine-lake-may-require-advance-booking",
+  "title": "A French Alpine Lake May Require Advance Booking",
+  "summary": "Chamonix proposes free reservations to ease summer crowds around Lac Blanc.",
+  "date": 1796083200000,
+  "cover": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/covers/1795450257672-cover.png",
+  "originalUrl": "https://www.theguardian.com/world/2026/nov/23/chamonix-mayor-tourist-limits-lac-blanc",
+  "reads": 1237,
+  "levels": {
+   "1": {
+    "content": "Lac Blanc is a lake in the French Alps. On busy summer days, up to 4,000 people visit the area. The nearby town of Chamonix wants to let in fewer people each day. Crowds can leave rubbish and damage the paths. They can also disturb animals.\n\nUnder the plan, visitors would book a place online before they go. The booking would be free. The town wants to allow between 600 and 1,000 visitors a day, depending on the month. The plan still needs final approval. If it goes ahead, the new system would start in June 2027 and run from June through September.",
+    "vocabulary": [
+     {
+      "word": "crowds",
+      "definition": "Large groups of people in one place."
+     },
+     {
+      "word": "paths",
+      "definition": "Small ways that people walk along."
+     },
+     {
+      "word": "book",
+      "definition": "To arrange to have a place later."
+     }
+    ],
+    "quiz": [
+     {
+      "question": "What would visitors have to do under the plan?",
+      "options": [
+       "They would pay to enter the lake area.",
+       "They would travel to the lake only in winter.",
+       "They would book a place online."
+      ],
+      "answer": 2
+     }
+    ],
+    "audio": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/audios/a-french-alpine-lake-may-require-advance-booking/level-1/b74ee6956b6f5d51fa53a6ee8e5f1e55e63ace5a769aea1ef3c5458b27bb3637.mp3"
+   },
+   "2": {
+    "content": "Hikers may soon need to book before visiting Lac Blanc and the nearby Chéserys lakes in the French Alps. The lakes sit in a nature reserve above Chamonix, with views of Mont Blanc. On busy summer days, as many as 4,000 people visit the area.\n\nChamonix proposes a daily limit of 600 to 1,000 visitors, depending on the month. Visitors would make a free reservation online and receive a QR code. Staff could check it at entrances to the protected area. If local authorities give final approval, the system would begin in June 2027 and apply from June through September.\n\nThe proposed limit aims to ease pressure on the reserve. Visitor numbers have more than doubled since 2020, according to local officials. Busy trails can wear down, and litter and noise can affect wildlife. Crowding can also make the visit less enjoyable. The town hopes that spreading visits across the season will give the landscape and its wildlife more breathing room.",
+    "vocabulary": [
+     {
+      "word": "reserve",
+      "definition": "An area set aside to protect plants, animals, or natural features."
+     },
+     {
+      "word": "limit",
+      "definition": "The greatest number or amount that is allowed."
+     },
+     {
+      "word": "reservation",
+      "definition": "An arrangement that holds a place for someone."
+     },
+     {
+      "word": "litter",
+      "definition": "Rubbish left on the ground or in a public place."
+     }
+    ],
+    "quiz": [
+     {
+      "question": "What would the reservation system change?",
+      "options": [
+       "It would charge for a QR code at the entrance.",
+       "It would close all parts of the reserve for the summer.",
+       "It would limit how many visitors could enter each day."
+      ],
+      "answer": 2
+     },
+     {
+      "question": "Why does Chamonix want to reduce crowds?",
+      "options": [
+       "It wants people to stop visiting the French Alps.",
+       "It wants to protect the reserve and improve the visit.",
+       "It needs to make room for a new road."
+      ],
+      "answer": 1
+     }
+    ],
+    "audio": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/audios/a-french-alpine-lake-may-require-advance-booking/level-2/879137de4242644161882121f2038784e0e8336b615ba001059a0662f16a10e3.mp3"
+   },
+   "3": {
+    "content": "Chamonix has proposed limits on visits to Lac Blanc and the nearby Chéserys lakes in the Aiguilles Rouges nature reserve. On peak summer days, the area can draw up to 4,000 people. The proposal would cap daily visits at between 600 and 1,000, depending on the month. A free online booking would give visitors a QR code for access. The plan still needs final approval, with a proposed start in June 2027 and a season running through September.\n\nLocal officials say visitor numbers have more than doubled since 2020. Heavy foot traffic wears down paths, while litter and noise put pressure on habitats. Overcrowding also changes what visitors experience. The head of the agency that manages the reserve cited a survey in which 55 percent of Lac Blanc visitors said they were disappointed.\n\nA coastal reservation scheme introduced near Marseille in 2022 offers a precedent. The mountain trial is intended to last three years, with a provisional budget of about 590,000 euros. Funding still has to be arranged. Some private landowners favor limiting crowds but disagree about the terms of access.\n\nFor Chamonix, the challenge is to retain public access while protecting the landscape. The trial would test whether limiting the busiest days can serve both aims.",
+    "vocabulary": [
+     {
+      "word": "cap",
+      "definition": "To set an upper limit on a number or amount."
+     },
+     {
+      "word": "habitats",
+      "definition": "Natural places where plants or animals live."
+     },
+     {
+      "word": "precedent",
+      "definition": "An earlier example that can guide a later decision."
+     },
+     {
+      "word": "provisional",
+      "definition": "Planned or agreed for now and subject to change."
+     },
+     {
+      "word": "retain",
+      "definition": "To keep something that might otherwise be lost."
+     }
+    ],
+    "quiz": [
+     {
+      "question": "How would the limit apply if the proposal is approved?",
+      "options": [
+       "It would cap visits in the summer months, with a limit that varies by month.",
+       "It would permanently close the area to most visitors.",
+       "It would apply to all mountain trails in France."
+      ],
+      "answer": 0
+     },
+     {
+      "question": "What does the visitor survey add to the case for action?",
+      "options": [
+       "It shows most visitors are willing to pay for entry.",
+       "It estimates how much the town would save by introducing bookings.",
+       "It suggests crowds are also an issue for the visitor experience."
+      ],
+      "answer": 2
+     },
+     {
+      "question": "What still needs to be arranged for the trial?",
+      "options": [
+       "A holiday on which all trails would close.",
+       "Funding for the planned three-year trial.",
+       "A new nature reserve on the coast near Marseille."
+      ],
+      "answer": 1
+     }
+    ],
+    "audio": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/audios/a-french-alpine-lake-may-require-advance-booking/level-3/46ee4a7be12c8f1c1ddc8a3089405b8d4e78ff661e226df9d18cff471177e839.mp3"
+   }
+  }
+ },
+ {
   "slug": "why-are-snails-eating-peoples-letters",
   "title": "Why Are Snails Eating People's Letters?",
   "summary": "Paper and damp mailboxes can offer these animals both food and shelter.",
