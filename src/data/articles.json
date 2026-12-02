@@ -1,5 +1,279 @@
 [
  {
+  "slug": "tiny-cars-are-becoming-a-big-hit-in-europe",
+  "title": "Tiny Cars Are Becoming a Big Hit in Europe",
+  "summary": "The BBC reports that European microcar sales doubled in five years.",
+  "date": 1796198400000,
+  "cover": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/covers/1796104471150-cover.png",
+  "originalUrl": "https://www.bbc.com/news/articles/cmwy9jne0g7qo?utm_source=chatgpt.com",
+  "reads": 1216,
+  "levels": {
+   "1": {
+    "content": "Selena Buse is 16 and lives near Paris. She drives a tiny electric car called the Citroën Ami. It has room for two people. She uses it to go to school and see friends.\n\nIn France, teens can drive some tiny cars from age 14. They need training and the right driving papers first. The rules are different in other countries.\n\nThe BBC says sales of tiny cars in Europe doubled in five years. These cars are useful for short trips. They can keep drivers dry in the rain. The Ami can go up to 45 kilometres per hour, so it is too slow for some roads.",
+    "vocabulary": [
+     {
+      "word": "tiny",
+      "definition": "Very small."
+     },
+     {
+      "word": "training",
+      "definition": "Lessons and practice that help you learn a skill."
+     },
+     {
+      "word": "trips",
+      "definition": "Journeys from one place to another."
+     }
+    ],
+    "quiz": [
+     {
+      "question": "What does Selena use her tiny car for?",
+      "options": [
+       "Moving furniture.",
+       "Taking long holidays.",
+       "Going to school."
+      ],
+      "answer": 2
+     }
+    ],
+    "audio": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/audios/tiny-cars-are-becoming-a-big-hit-in-europe/level-1/67ae9432b6c403be2ee85d4dc9dd1176593fc65119c4497c61223a3683f02c8d.mp3"
+   },
+   "2": {
+    "content": "Selena Buse, a 16-year-old near Paris, drives a two-seat Citroën Ami to school and to see friends. Public transport is limited where she lives, so having a vehicle helps her get around without relying on other people for a lift.\n\nIn France, teenagers can drive certain microcars from age 14 after training and gaining the required qualification. These vehicles fall into a separate legal category with limits on speed, weight and power. Driving rules vary across Europe. The Ami can reach 45 kilometres per hour and is designed for short trips.\n\nThe BBC reports that European microcar sales rose from around 30,000 to 60,000 over five years. In France, annual registrations rose from about 13,000 in 2019 to around 25,000 in 2025.\n\nA microcar can keep a driver dry and fit into a small parking space. Its low speed can make driving difficult on faster roads. It may also offer less protection in a crash than a regular car.",
+    "vocabulary": [
+     {
+      "word": "qualification",
+      "definition": "Proof that you have met the standards to do something."
+     },
+     {
+      "word": "category",
+      "definition": "A group of things that share certain features."
+     },
+     {
+      "word": "registrations",
+      "definition": "Vehicles officially recorded for use on the road."
+     },
+     {
+      "word": "protection",
+      "definition": "Something that helps keep you safe from harm."
+     }
+    ],
+    "quiz": [
+     {
+      "question": "What do French teens need before driving certain microcars?",
+      "options": [
+       "They need to complete training and gain the required qualification.",
+       "They need only permission from a parent.",
+       "They need to use an electric model instead of taking training."
+      ],
+      "answer": 0
+     },
+     {
+      "question": "Why can a microcar be difficult to drive on faster roads?",
+      "options": [
+       "Its top speed is much lower than the speed of other vehicles.",
+       "It is required to carry two people at all times.",
+       "It is too large to fit in a parking space."
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/audios/tiny-cars-are-becoming-a-big-hit-in-europe/level-2/886f6beb3b68fc946f2335e786ba035a097c228b438e4da6dc051a80366fd149.mp3"
+   },
+   "3": {
+    "content": "Selena Buse, a 16-year-old student near Paris, uses a Citroën Ami to reach school and visit friends. In an area where public transport is sometimes inconvenient, a two-seat electric microcar can offer independence on journeys of only a few kilometres.\n\nFrance allows teenagers as young as 14 to drive certain microcars once they complete the required training and obtain the appropriate qualification. These vehicles are legally classed as light quadricycles, four-wheeled vehicles with limits on weight, speed and power. Rules differ across Europe. The Ami's top speed is 45 kilometres per hour.\n\nAccording to figures reported by the BBC, European microcar sales doubled from roughly 30,000 to 60,000 over five years. France's annual registrations rose from about 13,000 in 2019 to around 25,000 in 2025. Electric models with distinctive styling are helping change the microcar's image, and teenagers now make up a significant part of the market.\n\nA compact vehicle takes up less parking space and may use less energy and material than a conventional car. On faster roads, however, its speed limits its usefulness. Light quadricycles also face different safety requirements and may provide less protection in a collision. Their appeal lies in meeting a specific need: convenient travel over short distances.",
+    "vocabulary": [
+     {
+      "word": "independence",
+      "definition": "The ability to make choices and act without relying on other people."
+     },
+     {
+      "word": "distinctive",
+      "definition": "Easy to recognize because it has a particular style or feature."
+     },
+     {
+      "word": "conventional",
+      "definition": "Of the usual or widely accepted type."
+     },
+     {
+      "word": "collision",
+      "definition": "An incident in which moving vehicles or objects hit each other."
+     },
+     {
+      "word": "compact",
+      "definition": "Small and arranged to use little space."
+     }
+    ],
+    "quiz": [
+     {
+      "question": "What change did the BBC report in European microcar sales?",
+      "options": [
+       "They stayed near 30,000 for five years.",
+       "They roughly doubled over five years.",
+       "They roughly halved over five years."
+      ],
+      "answer": 1
+     },
+     {
+      "question": "Why might a light quadricycle provide less protection in a crash?",
+      "options": [
+       "The vehicle must carry two people when it is in use.",
+       "It needs more room to park than a regular car.",
+       "It faces different safety requirements from regular passenger cars."
+      ],
+      "answer": 2
+     },
+     {
+      "question": "What use best fits the strengths of these microcars?",
+      "options": [
+       "Short everyday journeys where parking space may be limited.",
+       "Frequent long journeys on fast roads.",
+       "Driving as fast as regular cars on every road."
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/audios/tiny-cars-are-becoming-a-big-hit-in-europe/level-3/ecf2a6516a2e1452125c4b9268d9fc3407c74ada3e6427f9b4a8365fccb3913b.mp3"
+   }
+  }
+ },
+ {
+  "slug": "warren-buffett-dies-at-96",
+  "title": "Warren Buffett Dies at 96",
+  "summary": "He built his wealth by buying shares and holding them for years.",
+  "date": 1796169600000,
+  "cover": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/covers/warren-buffett-dies-at-96-f19c2c05a98d2abec20333cc266f99cbe57d1d003a818bbeb907964db0b3f8c5-memorial-muted.png",
+  "originalUrl": "manual-input:user-supplied-copy",
+  "reads": 1727,
+  "levels": {
+   "1": {
+    "content": "Warren Buffett died on December 1 at age 96, Berkshire Hathaway said. He bought his first shares at age 11. A share is a small part of a company. In 1965, Buffett took charge of Berkshire Hathaway. He turned it into a large group of businesses.\n\nBuffett bought shares in businesses he understood. He looked for a fair price. Then he often kept the shares for many years. This gave his money time to grow. Buying shares is still risky. People can lose money even if they wait.\n\nBuffett stayed in the Omaha home he bought in 1958. He planned to give most of his money to charity.",
+    "vocabulary": [
+     {
+      "word": "shares",
+      "definition": "Small parts of a company that people can buy."
+     },
+     {
+      "word": "fair",
+      "definition": "Right or reasonable, as in a price."
+     },
+     {
+      "word": "charity",
+      "definition": "Help for people or causes that need support."
+     }
+    ],
+    "quiz": [
+     {
+      "question": "What did Buffett often do after buying shares?",
+      "options": [
+       "He sold them right away.",
+       "He kept them for years.",
+       "He gave them away right away."
+      ],
+      "answer": 1
+     }
+    ],
+    "audio": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/audios/warren-buffett-dies-at-96/level-1/4aaddc283ea22d3eb3645fa3d8ded1fb91abaf6ac28eb049de5a7493aad3ae0e.mp3"
+   },
+   "2": {
+    "content": "Berkshire Hathaway announced that Warren Buffett died on December 1 at the age of 96. Buffett, who grew up in Omaha, bought his first shares at 11. His teacher Benjamin Graham later taught him that a company's share price can differ from what the business is really worth.\n\nIn 1965, Buffett took control of Berkshire Hathaway, a struggling textile company. He turned it into a group with businesses in insurance, railways and energy. He also invested in Coca-Cola and Apple. He looked for businesses he understood, paid what he considered a reasonable price and often held shares for years.\n\nTime helped his wealth grow as he reinvested his earnings. The money he earned could then earn more. This kind of growth takes time, and all investments involve risk.\n\nBuffett stayed in the Omaha home he bought in 1958. In 2006, he announced plans to give most of his wealth to charity. He helped launch the Giving Pledge in 2010 to encourage other wealthy people to give.",
+    "vocabulary": [
+     {
+      "word": "worth",
+      "definition": "The value that something has."
+     },
+     {
+      "word": "struggling",
+      "definition": "Having difficulty doing well or continuing to operate."
+     },
+     {
+      "word": "reasonable",
+      "definition": "Fair and sensible in the situation."
+     },
+     {
+      "word": "reinvested",
+      "definition": "Put money earned from an investment back into investments."
+     }
+    ],
+    "quiz": [
+     {
+      "question": "What did Benjamin Graham teach Buffett about share prices?",
+      "options": [
+       "They always show what a business is worth.",
+       "They depend mainly on how old a business is.",
+       "They can differ from a business's actual value."
+      ],
+      "answer": 2
+     },
+     {
+      "question": "How did reinvesting help Buffett's wealth grow?",
+      "options": [
+       "It let his earlier earnings generate more earnings.",
+       "It let him predict future share prices.",
+       "It protected him from every loss."
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/audios/warren-buffett-dies-at-96/level-2/510e457d4f98b0f12e7a74182749953b8599632aed05f5698d395b5fe7d1baa0.mp3"
+   },
+   "3": {
+    "content": "Warren Buffett, the investor known as the Oracle of Omaha, died on December 1 at age 96, Berkshire Hathaway announced. His mentor Benjamin Graham taught him to distinguish a company's market price from its underlying value. Buffett treated a share as a stake in a business and asked whether that business could keep earning money for decades.\n\nAfter taking control of Berkshire in 1965, he transformed a struggling textile company into a diversified group with businesses ranging from insurance to railways and energy. He held stakes in Coca-Cola and Apple. Reinvesting returns allowed earlier gains to generate further earnings, a process known as compounding. Buffett's fortune reflected both the investments he chose and the time he gave them to grow. Markets remain unpredictable, and patience alone cannot guarantee similar returns.\n\nBuffett stayed in the Omaha house he bought in 1958. By the time of his death, he had donated shares worth at least $66 billion. In 2010, he helped launch the Giving Pledge with Bill and Melinda Gates to encourage other wealthy people to give a substantial share of their fortunes.\n\nGreg Abel took over as chief executive after Buffett announced in 2025 that he would step down. Buffett's son Howard became chairman in September 2026. Berkshire now faces a future without the investor who shaped its culture for decades.",
+    "vocabulary": [
+     {
+      "word": "mentor",
+      "definition": "An experienced person who teaches and guides someone."
+     },
+     {
+      "word": "underlying",
+      "definition": "Existing at a deeper level beneath what is immediately visible."
+     },
+     {
+      "word": "stake",
+      "definition": "A share in the ownership of a business."
+     },
+     {
+      "word": "diversified",
+      "definition": "Spread across different kinds of activity or investment."
+     },
+     {
+      "word": "compounding",
+      "definition": "Growth that occurs when earlier earnings generate additional earnings."
+     }
+    ],
+    "quiz": [
+     {
+      "question": "What did Buffett consider when buying a stake in a business?",
+      "options": [
+       "Whether it could keep earning money for decades.",
+       "Whether its share price would rise the next day.",
+       "Whether it avoided every short-term loss."
+      ],
+      "answer": 0
+     },
+     {
+      "question": "What limit does the reading place on Buffett's example?",
+      "options": [
+       "Long holding periods guarantee gains for all investors.",
+       "Reinvesting makes future market prices predictable.",
+       "Patience cannot guarantee that others will achieve comparable returns."
+      ],
+      "answer": 2
+     },
+     {
+      "question": "What was the purpose of the Giving Pledge?",
+      "options": [
+       "To help new investors buy shares in Berkshire.",
+       "To encourage wealthy people to give away a substantial part of their wealth.",
+       "To direct charitable donations into the railway and energy businesses."
+      ],
+      "answer": 1
+     }
+    ],
+    "audio": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/audios/warren-buffett-dies-at-96/level-3/d9aa0cc574a85b7e2f798f1a11fd3ee11d1dd9d9aac7871653ebe31bf5e7de50.mp3"
+   }
+  }
+ },
+ {
   "slug": "one-million-satellites-could-change-our-night-sky",
   "title": "One Million Satellites Could Change Our Night Sky",
   "summary": "The US has approved a plan to put SpaceX computers in orbit.",
