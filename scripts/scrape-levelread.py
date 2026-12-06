@@ -119,8 +119,10 @@ def list_slugs(pages: int) -> list[str]:
 def article_record(slug: str) -> dict | None:
     html = fetch(f'{BASE}/news/level-1/{slug}')
     rows = parse_rows(decode_html_payload(html))
-    trees = [resolve(rows[r], rows) for r in rows
-             if isinstance(rows[r], list) and rows[r] and rows[r][0] == '$']
+    # Site change (2026-12): the article record row is now wrapped in an outer
+    # list, so its root is no longer ['$' ...]. Scan every row instead of
+    # only '$'-rooted trees.
+    trees = [resolve(rows[r], rows) for r in rows]
     recs = []
     for t in trees:
         find_dicts(t, lambda d: isinstance(d.get('levels'), list) and bool(d['levels'])
