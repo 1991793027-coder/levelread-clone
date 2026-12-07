@@ -1,5 +1,279 @@
 [
  {
+  "slug": "inside-canadas-polar-bear-jail",
+  "title": "Inside Canada's Polar Bear Jail",
+  "summary": "A new film shows how a Canadian town lives with polar bears.",
+  "date": 1796630400000,
+  "cover": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/covers/1796309212506-cover.png",
+  "originalUrl": "https://www.theguardian.com/film/2026/dec/02/nuisance-bear-documentary-canada",
+  "reads": 1102,
+  "levels": {
+   "1": {
+    "content": "Churchill is a small town in Canada. A new film called Nuisance Bear shows how people live with polar bears there. Visitors come to see the bears. But bears can be dangerous near homes.\n\nPolar bears hunt seals on sea ice. When the ice melts, the bears come onto land. Warmer weather can keep them on land longer.\n\nWhen a bear comes into town, wildlife officers first try to make it leave. If it stays, they may catch it. They take it to a place people call the polar bear jail. The jail helps keep people and bears safe. Officers let the bears go later.",
+    "vocabulary": [
+     {
+      "word": "hunt",
+      "definition": "To look for animals to catch and eat."
+     },
+     {
+      "word": "melts",
+      "definition": "Changes from ice into water."
+     },
+     {
+      "word": "jail",
+      "definition": "Usually a place where people are locked up."
+     }
+    ],
+    "quiz": [
+     {
+      "question": "Why do officers use the polar bear jail?",
+      "options": [
+       "To help keep people and bears safe.",
+       "To let visitors feed the bears.",
+       "To teach the bears to hunt."
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/audios/inside-canadas-polar-bear-jail/level-1/b57fdc94c36966ef9c58f67db2cb81149cf7600f22dd9773dbe3abfe6bd5b673.mp3"
+   },
+   "2": {
+    "content": "Churchill, a town on Canada's Hudson Bay, attracts visitors who want to see polar bears in the wild. The documentary Nuisance Bear looks at what it is like to live there. After an opening in Los Angeles, the film is due to reach cinemas in New York, Canada and the United Kingdom on December 4.\n\nPolar bears use sea ice to hunt seals. When the ice melts, the bears move onto land. As winter approaches, they gather near Churchill and wait for the bay to freeze again. Warmer conditions can shorten the hunting season and keep bears on land longer.\n\nWhen a bear comes too close to homes, wildlife officers first try to drive it away. If it stays, they may capture it and take it to a holding facility nicknamed the polar bear jail. Some bears are moved by helicopter. Those still at the facility when the bay freezes are released onto the ice. Residents can also help prevent dangerous encounters by keeping rubbish out of bears' reach.",
+    "vocabulary": [
+     {
+      "word": "gather",
+      "definition": "To come together in one place."
+     },
+     {
+      "word": "shorten",
+      "definition": "To make something last for less time."
+     },
+     {
+      "word": "facility",
+      "definition": "A place built or set up for a particular purpose."
+     },
+     {
+      "word": "encounters",
+      "definition": "Meetings or situations in which people or animals come across one another."
+     }
+    ],
+    "quiz": [
+     {
+      "question": "Why do bears gather near Churchill as winter approaches?",
+      "options": [
+       "They follow seals into the town.",
+       "They wait for the land to warm up.",
+       "They wait for the bay to freeze again."
+      ],
+      "answer": 2
+     },
+     {
+      "question": "What happens to bears still at the facility when the bay freezes?",
+      "options": [
+       "They are let out onto the ice.",
+       "They are moved closer to the town's homes.",
+       "They stay there until the ice melts again."
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/audios/inside-canadas-polar-bear-jail/level-2/e8ffd5350f245d08b1a0b2b6fa89ce7c5968cb21f26cc2df936d57f159cf5cb0.mp3"
+   },
+   "3": {
+    "content": "In Churchill, Manitoba, polar bears draw tourists from around the world, yet a bear wandering among homes can endanger residents. The documentary Nuisance Bear, directed by Jack Weisman and Gabriela Osio Vanden, explores this tension. It won the Grand Jury Prize in the U.S. Documentary Competition at Sundance and is due in cinemas in New York, Canada and the United Kingdom on December 4.\n\nChurchill lies on western Hudson Bay. Polar bears hunt seals from the sea ice and come ashore when it breaks up. Earlier ice loss and a later freeze can leave bears with fewer opportunities to hunt. More time ashore may increase the chances of encounters with people.\n\nManitoba's Polar Bear Alert Program first tries to drive bears away from town. Officers may temporarily confine bears that remain in a holding facility nicknamed the polar bear jail. Some are relocated by helicopter. Those still in the facility when the bay freezes are released onto the ice. Securing rubbish can help prevent encounters in the first place.\n\nThe film also visits Arviat, an Inuit community farther north, to show another way people live alongside the same bear population. The film invites audiences to consider what draws the bears into contact with people.",
+    "vocabulary": [
+     {
+      "word": "endanger",
+      "definition": "To put someone or something at risk of harm."
+     },
+     {
+      "word": "tension",
+      "definition": "Pressure or conflict between needs or interests that are hard to reconcile."
+     },
+     {
+      "word": "ashore",
+      "definition": "Onto or on land from the water or sea ice."
+     },
+     {
+      "word": "confine",
+      "definition": "To keep a person or animal within a limited space."
+     },
+     {
+      "word": "relocated",
+      "definition": "Moved to a different place."
+     }
+    ],
+    "quiz": [
+     {
+      "question": "Why might a shorter sea-ice season bring bears and people into contact more often?",
+      "options": [
+       "It encourages bears to hunt seals near homes.",
+       "It lets bears hunt seals for more of the year.",
+       "It can leave bears on land for longer."
+      ],
+      "answer": 2
+     },
+     {
+      "question": "What role does the holding facility play in Manitoba's program?",
+      "options": [
+       "It is where officers train bears to avoid rubbish.",
+       "It lets officers hold bears temporarily when efforts to drive them away fail.",
+       "It is where officers take every bear they see near town."
+      ],
+      "answer": 1
+     },
+     {
+      "question": "What does Arviat contribute to the film?",
+      "options": [
+       "An explanation of how Churchill built its holding facility.",
+       "A different account of living alongside the same bears.",
+       "An account of a community outside the bears' range."
+      ],
+      "answer": 1
+     }
+    ],
+    "audio": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/audios/inside-canadas-polar-bear-jail/level-3/63eaa2255b2759dbeff714597f1d2d1f7ece4c09edcc196c10980310b1a2c001.mp3"
+   }
+  }
+ },
+ {
+  "slug": "japanese-towns-plan-new-uses-for-empty-homes",
+  "title": "Japanese Towns Plan New Uses for Empty Homes",
+  "summary": "The proposals include tourist lodging and trial stays for potential residents.",
+  "date": 1796601600000,
+  "cover": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/covers/1795737252153-cover.png",
+  "originalUrl": "https://newsonjapan.com/article/151513.php",
+  "reads": 1323,
+  "levels": {
+   "1": {
+    "content": "About nine million homes in Japan were empty in 2023. Some were for sale or rent. Others stood empty because their owners could not find buyers. Older homes can cost a lot to repair.\n\nTwo towns are looking for new ways to use some of these homes. Shikama wants to give tourists more places to stay. Mori plans to fix up some houses for people who might move there. They could live in the town for a short time before they decide to move.\n\nSome empty homes need too much work. Others are far from schools, hospitals or public transport. Each town has to find homes that fit its plans.",
+    "vocabulary": [
+     {
+      "word": "rent",
+      "definition": "Money you pay regularly to use a home or another thing."
+     },
+     {
+      "word": "buyers",
+      "definition": "People who buy something."
+     },
+     {
+      "word": "repair",
+      "definition": "To fix something that is broken or damaged."
+     }
+    ],
+    "quiz": [
+     {
+      "question": "Who would stay in the homes Mori plans to fix up?",
+      "options": [
+       "People who might move to Mori.",
+       "People who repair schools.",
+       "People who already live in Mori."
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/audios/japanese-towns-plan-new-uses-for-empty-homes/level-1/8e3467c1864768f9f9f62a6c5ea2bdd547f98bca6c8dd4b105405efbab070e5d.mp3"
+   },
+   "2": {
+    "content": "A house in Ome, in western Tokyo, sold for 700,000 yen. Repairing its damaged bathroom pipes alone could cost two to three million yen. The house also stands in an area at risk of landslides. A low price can hide the cost of making a home usable.\n\nA national survey counted about nine million vacant homes in Japan in 2023, or 13.8 percent of all homes. Some were for sale or rent, and others were used only from time to time. Japan's aging population and moves to larger cities can leave older houses empty, especially when people inherit homes in places where they no longer live.\n\nShikama, in Miyagi Prefecture, is working to turn empty homes into places for tourists to stay. Mori, in Shizuoka Prefecture, plans to renovate some houses so people thinking of moving there can try living in town first. Both ideas could give houses a new purpose. How much repairs cost and how close a house is to services can determine whether it is suitable.",
+    "vocabulary": [
+     {
+      "word": "vacant",
+      "definition": "Empty and without anyone living or staying in it."
+     },
+     {
+      "word": "inherit",
+      "definition": "To receive money or property from someone after that person dies."
+     },
+     {
+      "word": "renovate",
+      "definition": "To repair and improve a building."
+     },
+     {
+      "word": "suitable",
+      "definition": "Right for a particular person, situation, or purpose."
+     }
+    ],
+    "quiz": [
+     {
+      "question": "Which repair could cost more than the house in Ome itself?",
+      "options": [
+       "Fixing the bathroom pipes could cost more than the house.",
+       "Fixing the roof could cost more than the house.",
+       "Fixing the windows could cost more than the house."
+      ],
+      "answer": 0
+     },
+     {
+      "question": "What is Shikama trying to do with some empty houses?",
+      "options": [
+       "It is trying to turn them into schools.",
+       "It is trying to turn them into homes people buy after a trial stay.",
+       "It is trying to turn them into places for tourists to stay."
+      ],
+      "answer": 2
+     }
+    ],
+    "audio": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/audios/japanese-towns-plan-new-uses-for-empty-homes/level-2/5d0d7d89a128a0559bb6246686847dc2464ba62617b1c9af95aca115aed7562e.mp3"
+   },
+   "3": {
+    "content": "A two-story home in Ome, in western Tokyo, sold for 700,000 yen. Its damaged bathroom pipes alone could cost two to three million yen to repair, and the property is in an area at risk of landslides. The gap between the sale price and the repair estimate illustrates how little the price can tell a buyer about the cost of making a property usable.\n\nJapan's 2023 housing survey counted about nine million vacant homes, representing 13.8 percent of the country's housing stock. The figure includes homes awaiting tenants or buyers and others used occasionally. Some older houses become hard to sell as younger residents leave for larger cities and heirs settle elsewhere. In the meantime, owners may face taxes and maintenance costs.\n\nShikama, in Miyagi Prefecture, is trying to convert vacant houses into tourist accommodation. Mori, in Shizuoka Prefecture, plans to offer short stays in renovated homes so prospective residents can try living there before committing to a move.\n\nThese proposals respond to different local needs. Their feasibility depends on the condition of the buildings, the cost of renovation and access to services. An empty house that is cheap to buy may still be costly to put back into use.",
+    "vocabulary": [
+     {
+      "word": "stock",
+      "definition": "The total supply of something available, such as homes in a country."
+     },
+     {
+      "word": "heirs",
+      "definition": "People who receive or are entitled to receive property after someone dies."
+     },
+     {
+      "word": "accommodation",
+      "definition": "A place for someone to stay or live."
+     },
+     {
+      "word": "prospective",
+      "definition": "Expected or possible in the future."
+     },
+     {
+      "word": "feasibility",
+      "definition": "How practical or possible it is to carry out a plan."
+     }
+    ],
+    "quiz": [
+     {
+      "question": "What does the survey's nine-million figure include?",
+      "options": [
+       "It includes only houses that are too damaged to sell.",
+       "It includes homes waiting for tenants or buyers and homes used occasionally.",
+       "It includes only homes that heirs have refused to accept."
+      ],
+      "answer": 1
+     },
+     {
+      "question": "What is Mori trying to make easier for prospective residents?",
+      "options": [
+       "It wants them to buy a house in Mori without seeing it first.",
+       "It wants them to rent a holiday home and run it as a business.",
+       "It wants them to experience local life before deciding to move."
+      ],
+      "answer": 2
+     },
+     {
+      "question": "What does the passage say will help determine whether reuse is feasible?",
+      "options": [
+       "The building's condition, renovation costs and access to services matter.",
+       "The age of the previous owner, the size of the town and the year of the survey matter.",
+       "The sale price alone determines whether a house can be reused."
+      ],
+      "answer": 0
+     }
+    ],
+    "audio": "https://news-in-levels-1252061619.cos.ap-guangzhou.myqcloud.com/audios/japanese-towns-plan-new-uses-for-empty-homes/level-3/8d80f5a776bbe6192cff876224fe6fbf437d94b3ae8bb7889bb8a2d764c78a87.mp3"
+   }
+  }
+ },
+ {
   "slug": "global-fashion-brands-move-orders-from-bangladesh-to-india",
   "title": "Global Fashion Brands Move Orders from Bangladesh to India",
   "summary": "Factory owners report that buyers moved about $254 million in clothing orders.",
