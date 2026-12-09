@@ -29,6 +29,15 @@ export interface Article {
   levels: Record<'1' | '2' | '3', LevelData>
 }
 
+export interface ArticleSummary {
+  slug: string
+  title: string
+  summary: string
+  date: number
+  reads: number
+  wordCounts: Record<'1' | '2' | '3', number>
+}
+
 export type Level = 1 | 2 | 3
 
 export interface SavedWord {

@@ -33,8 +33,8 @@ export default function Header({ lang }: { lang: Lang }) {
           <NavLink to="/news/level-3" className={navClass}>
             {lang === 'zh' ? '第 3 级' : 'Level 3'}
           </NavLink>
-          <NavLink to="/about" className={({ isActive }) => (isActive ? 'plus active' : 'plus')}>
-            {t('nav_plus', lang)}
+          <NavLink to="/wordbook" className={navClass}>
+            {t('nav_wordbook', lang)}
           </NavLink>
         </div>
         <div className="header-right">
