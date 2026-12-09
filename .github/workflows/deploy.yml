@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    # 08:30 Asia/Shanghai (UTC+8)
+    - cron: '30 0 * * *'
 
 permissions:
   contents: read
@@ -23,6 +26,15 @@ jobs:
         with:
           node-version: 20
           cache: npm
+      - name: Sync latest article data from upstream
+        run: |
+          git remote add upstream https://github.com/Haoo-7/levelread-clone.git 2>/dev/null || true
+          if git fetch --depth=1 upstream main && git show upstream/main:src/data/articles.json > /tmp/articles.json && [ -s /tmp/articles.json ]; then
+            cp /tmp/articles.json src/data/articles.json
+            echo "Latest article data synced from upstream."
+          else
+            echo "Could not fetch upstream data; deploying the existing local data."
+          fi
       - run: npm ci
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3

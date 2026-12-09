@@ -15,8 +15,12 @@ npm run build && npm run preview   # 本地生产预览
 推送到 main 分支后 GitHub Actions 自动构建并部署到 GitHub Pages：
 **https://haoo-7.github.io/levelread-clone/**
 
+本仓库的 fork 会在每天北京时间 08:30 从原始仓库同步最新文章数据，
+并使用当前 fork 的精简界面重新构建和发布。GitHub Actions 的定时任务
+可能会有几分钟延迟。
+
 - 路由使用 HashRouter（`/#/news/level-1/...`），Pages 无需服务器配置
-- 每日定时任务（08:00）增量同步新文章后自动 commit + push，线上随之更新
+- 原始仓库每日定时增量同步新文章；fork 会在部署前自动获取最新文章数据
 - 学习数据（生词本/进度）保存在各设备浏览器本地；跨设备可用生词本的导出/导入
 
 ## 功能对照
